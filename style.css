@@ -1,0 +1,80 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background: linear-gradient(135deg,#e0e7ff,#f8fafc);
+}
+
+/* Header */
+.header{
+    text-align:center;
+    padding:30px;
+}
+
+/* Profile Circle */
+.profile{
+    width:130px;
+    height:130px;
+    margin:auto;
+    border-radius:50%;
+    overflow:hidden;
+    border:4px solid #4f46e5;
+    box-shadow:0 0 20px rgba(79,70,229,0.4);
+}
+
+.profile img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* Title */
+h1{
+    margin:10px 0 5px 0;
+    color:#111827;
+}
+
+/* Box */
+.box{
+    width:90%;
+    max-width:600px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Input */
+input{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    margin-top:10px;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:8px;
+    background:#4f46e5;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3730a3;
+}
+
+/* Answer */
+#answer{
+    margin-top:15px;
+    background:#f1f5f9;
+    padding:15px;
+    border-radius:10px;
+    min-height:50px;
+}
